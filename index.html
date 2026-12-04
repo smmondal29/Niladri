@@ -201,13 +201,13 @@
         }
 
         .diary-inner img {
-            width: 148px;
-            height: 148px;
-            object-fit: cover;
-            object-position: top center;
-            border-radius: 14px;
+            width: 150px;
+            height: 165px;
+            object-fit: contain;
+            background: #FFF8EA;
+            border-radius: 12px;
             border: 3px solid var(--maroon);
-            box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.15);
             margin-bottom: 10px;
         }
 
@@ -286,9 +286,9 @@
         .cutout-frame {
             position: relative;
             width: 240px;
-            height: 240px;
+            height: 270px;
             margin: 0 auto;
-            background: linear-gradient(135deg, #FFE5A5 0%, #F3C65F 100%);
+            background: linear-gradient(135deg, #FFF5DC 0%, #F9E3B0 100%);
             border-radius: 22px;
             padding: 8px;
             border: 4px solid var(--maroon);
@@ -302,12 +302,11 @@
         .cutout-frame img {
             width: 100%;
             height: 100%;
-            object-fit: cover;
-            object-position: top center;
+            object-fit: contain;
             border-radius: 16px;
             transition: transform 0.4s;
         }
-        .cutout-frame:hover img { transform: scale(1.05); }
+        .cutout-frame:hover img { transform: scale(1.04); }
 
         .family-grid {
             display: grid;
@@ -446,8 +445,8 @@
 
         .game-stage {
             position: relative;
-            width: 220px;
-            height: 220px;
+            width: 230px;
+            height: 250px;
             margin: 20px auto;
             display: flex;
             align-items: center;
@@ -455,15 +454,15 @@
         }
 
         .game-baby {
-            width: 200px;
-            height: 200px;
+            width: 210px;
+            height: 235px;
             border-radius: 20px;
             border: 4px solid var(--gold);
-            object-fit: cover;
-            object-position: top center;
+            object-fit: contain;
+            background: #FFF8EA;
             transition: transform 0.25s;
         }
-        .game-baby.happy { transform: scale(1.1) rotate(-3deg); }
+        .game-baby.happy { transform: scale(1.06) rotate(-2deg); }
 
         .spoon-btn {
             background: linear-gradient(135deg, var(--gold), #E0A82E);
@@ -494,13 +493,13 @@
         /* 6. AMADER MUHURTO (GALLERY) */
         .gallery-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
             gap: 20px;
         }
 
         .polaroid {
-            background: #FFFFFF;
-            padding: 12px 12px 20px;
+            background: #FFFDF8;
+            padding: 12px 12px 18px;
             border-radius: 12px;
             border: 1px solid #E5D3B3;
             box-shadow: 0 10px 22px rgba(0,0,0,0.08);
@@ -510,9 +509,9 @@
         .polaroid:hover { transform: translateY(-6px) rotate(1deg); }
         .polaroid img {
             width: 100%;
-            height: 230px;
-            object-fit: cover;
-            object-position: top center;
+            height: 260px;
+            object-fit: contain;
+            background: #FFF8EA;
             border-radius: 8px;
             margin-bottom: 10px;
         }
@@ -682,7 +681,7 @@
 
             <div class="envelope-box">
                 <p style="font-weight: 600; color: var(--maroon);">💌 নীলাদ্রির তরফ থেকে বিশেষ চিঠি</p>
-                <div class="wax-seal" onclick="toggleLetter()" title="চিঠি খুলুন">👆</div>
+                <div class="wax-seal" onclick="toggleLetter()" title="চিঠি খুলুন">নী</div>
                 <p style="font-size: 13px; color: #5C3A21;">(চিঠিটি খুলতে গোল মোহরে ক্লিক করুন)</p>
 
                 <div class="letter-paper" id="letterPaper">
